@@ -1,0 +1,64 @@
+.stats-theme {
+    padding: 70px 0;
+    background: #f5f7fa;
+  }
+
+  .stats-theme .stat-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+    transition: all 0.4s ease;
+    border: 1px solid #e0e0e0;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+  }
+
+  .stat-card:hover {
+    background: linear-gradient(135deg, #002147, #cc0000);
+    color: #fff;
+    transform: translateY(-6px);
+    border-color: transparent;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  }
+
+  .stat-card img {
+    width: 45px;
+    margin-bottom: 18px;
+    transition: filter 0.3s ease;
+  }
+
+  .stat-card:hover img {
+    filter: brightness(0) invert(1) drop-shadow(0 0 5px rgba(255,255,255,0.3));
+  }
+
+  .stat-card h4 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #002147;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+  }
+
+  .stat-card:hover h4 {
+    color: #ffffff;
+  }
+
+  .stat-card p {
+    font-size: 15px;
+    color: #555;
+    margin: 0;
+    transition: color 0.3s ease;
+  }
+
+  .stat-card:hover p {
+    color: #eaeaea;
+  }
+
+  @media (max-width: 767px) {
+    .stat-card {
+      margin-bottom: 25px;
+    }
+  }
